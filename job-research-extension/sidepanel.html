@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Research Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔍 Job Research Assistant</h1>
+    </header>
+
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Detecting job posting...</p>
+    </div>
+
+    <div id="no-data" class="no-data" style="display: none;">
+      <p>📋 Navigate to a job posting to see company research</p>
+      <p class="hint">Supported sites: LinkedIn, Indeed, Glassdoor, Monster, ZipRecruiter, Dice, Lever, Ashby, Greenhouse</p>
+    </div>
+
+    <div id="content" style="display: none;">
+      <section class="company-header">
+        <h2 id="company-name">Company Name</h2>
+        <p class="job-title" id="job-title">Job Title</p>
+        <p class="location" id="location">Location</p>
+      </section>
+
+      <section class="quick-links">
+        <h3>Quick Links</h3>
+        <div class="link-grid">
+          <a href="#" id="link-glassdoor" target="_blank" class="link-button">
+            <span class="icon">⭐</span>
+            Glassdoor Reviews
+          </a>
+          <a href="#" id="link-linkedin" target="_blank" class="link-button">
+            <span class="icon">💼</span>
+            LinkedIn Profile
+          </a>
+          <a href="#" id="link-crunchbase" target="_blank" class="link-button">
+            <span class="icon">💰</span>
+            Crunchbase
+          </a>
+          <a href="#" id="link-news" target="_blank" class="link-button">
+            <span class="icon">📰</span>
+            Recent News
+          </a>
+          <a href="#" id="link-salary" target="_blank" class="link-button">
+            <span class="icon">💵</span>
+            Salary Data
+          </a>
+          <a href="#" id="link-google" target="_blank" class="link-button">
+            <span class="icon">🔎</span>
+            Google Search
+          </a>
+        </div>
+      </section>
+
+      <section class="news-section">
+        <h3>Recent News</h3>
+        <div id="news-container">
+          <p class="loading-text">Loading news...</p>
+        </div>
+      </section>
+
+      <section class="tips-section">
+        <h3>💡 Research Tips</h3>
+        <ul>
+          <li>Check Glassdoor for interview experiences and salary data</li>
+          <li>Look for recent news about layoffs, funding, or leadership changes</li>
+          <li>Review the company's LinkedIn to understand team size and growth</li>
+          <li>Search for the hiring manager on LinkedIn for context</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
